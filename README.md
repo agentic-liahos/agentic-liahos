@@ -28,4 +28,4 @@ I build **Agentic AI systems, LLM integrations, and Data Engineering pipelines**
 - **[Job Postings Dashboard](https://github.com/agentic-liahos/Power-BI-Dashboard)** — Interactive dashboard analyzing hiring and market trends.
 
 #### Connect
-- **LinkedIn:** [linkedin.com/in/liahos-data](https://www.linkedin.com/in/liahos-data/)
+- **LinkedIn:** [linkedin.com/in/agentic-liahos](https://www.linkedin.com/in/agentic-liahos/)
