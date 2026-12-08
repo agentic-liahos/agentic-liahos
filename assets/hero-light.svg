@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Sohail Sarwar — Agentic AI &amp; Automation Engineer">
+  <rect width="900" height="190" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="28" y="26" width="278" height="24" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1"/>
+  <circle cx="42" cy="38" r="4" fill="#16a34a"/>
+  <text x="54" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16a34a">AVAILABLE FOR AI &amp; AUTOMATION</text>
+
+  <text x="28" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" letter-spacing="-0.5">Sohail Sarwar</text>
+  <text x="275" y="90" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="600" fill="#2563eb">@agentic-liahos</text>
+
+  <text x="28" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#475569">Agentic AI &amp; LLM Integration Developer · AI Automation &amp; Data Engineering</text>
+  <text x="28" y="152" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#64748b">I build rule-enforced Agentic AI systems, automated Excel/invoice pipelines, and full-stack AI MVPs.</text>
+</svg>
