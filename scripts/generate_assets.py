@@ -11,6 +11,8 @@ import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
 
+from fonts import FONT_CSS
+
 USERNAME = "agentic-liahos"
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
@@ -68,8 +70,8 @@ THEMES = {
     },
 }
 
-FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-MONO = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+FONT = "ZF, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+MONO = "ZM, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
 
 def get_token() -> str | None:
@@ -170,7 +172,7 @@ def write_svg(name: str, content: str) -> None:
 
 def dot_canvas(t: dict, w: int, h: int, rx: int = 18) -> str:
     return (
-        f'<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">'
+        f'<defs><style>{FONT_CSS}</style><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">'
         f'<circle cx="11" cy="11" r="1.3" fill="{t["dots"]}" opacity="{t["dots_op"]}"/>'
         f'</pattern></defs>'
         f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="{rx}" fill="{t["canvas"]}" stroke="{t["stroke"]}" stroke-width="2"/>'
@@ -255,6 +257,7 @@ def gen_badge(theme_name: str, label: str, accent: bool = False) -> str:
     fg = t["coral_text"] if accent else t["text"]
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label)}">
+  <defs><style>{FONT_CSS}</style></defs>
   <rect x="4" y="7" width="{w - 10}" height="36" rx="10" fill="{t['shadow']}"/>
   <rect x="1" y="3" width="{w - 10}" height="36" rx="10" fill="{bg}" stroke="{t['stroke']}" stroke-width="2"/>
   <text x="{(w - 10) / 2 + 1:.1f}" y="27" font-family="{FONT}" font-weight="600" font-size="16" fill="{fg}" text-anchor="middle">{escape(label)}</text>
@@ -268,6 +271,7 @@ def gen_label(theme_name: str, title: str, sub: str, badge_color: str) -> str:
     sw = len(sub) * 8.5 + 28
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title)}">
+  <defs><style>{FONT_CSS}</style></defs>
   <g transform="rotate(-1.2 100 33)">
     <rect x="16" y="14" width="{tw}" height="44" rx="12" fill="{t['shadow']}"/>
     <rect x="12" y="10" width="{tw}" height="44" rx="12" fill="{badge_color}" stroke="{t['stroke']}" stroke-width="2"/>
@@ -391,7 +395,8 @@ def gen_app_card(
 
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(title)}">
-  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.3" fill="{t['dots']}" opacity="{t['dots_op']}"/></pattern></defs>
+  <defs><style>{FONT_CSS}</style></defs>
+  <defs><style>{FONT_CSS}</style><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.3" fill="{t['dots']}" opacity="{t['dots_op']}"/></pattern></defs>
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="{t['canvas']}"/>
   <rect x="2" y="2" width="{w - 4}" height="{h - 4}" rx="17" fill="url(#dots)"/>
   <rect x="20" y="20" width="404" height="244" rx="18" fill="{t['shadow']}"/>
