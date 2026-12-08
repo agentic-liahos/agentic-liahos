@@ -1,12 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="156" viewBox="0 0 440 156" role="img" aria-label="BiteOps">
-  <rect width="440" height="156" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
-  <rect x="20" y="18" width="239" height="22" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
-  <text x="31" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#2563eb">MOBILE AI · FLUTTER + SQLCIPHER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="276" viewBox="0 0 440 276" role="img" aria-label="BiteOps">
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.3" fill="#66615a" opacity="0.22"/></pattern></defs>
+  <rect x="1" y="1" width="438" height="274" rx="18" fill="#fbf6ee"/>
+  <rect x="2" y="2" width="436" height="272" rx="17" fill="url(#dots)"/>
+  <rect x="20" y="20" width="404" height="244" rx="18" fill="#22201c"/>
+  <rect x="16" y="16" width="404" height="244" rx="18" fill="#f4efe6" stroke="#22201c" stroke-width="2"/>
 
-  <text x="20" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">BiteOps</text>
-  <text x="20" y="90" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Local-first AI nutrition coach with 256-bit encryption,</text>
-  <text x="20" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#475569">EXIF sanitization, and deterministic macro math.</text>
+  <rect x="36" y="36" width="64" height="64" rx="14" fill="#ffffff" stroke="#22201c" stroke-width="2"/>
+  <g transform="translate(36 36)"><circle cx="32" cy="32" r="15" fill="#ff7a59" stroke="#0a0b18" stroke-width="2"/><path d="M32 22 V32 L39 36" fill="none" stroke="#0a0b18" stroke-width="2.5" stroke-linecap="round"/></g>
 
-  <text x="20" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#64748b">Flutter · Drift · Supabase · Gemini</text>
-  <text x="420" y="136" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#2563eb">Live MVP ↗</text>
+  <text x="114" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="25" fill="#22201c">BiteOps</text>
+  <rect x="114" y="75" width="88" height="23" rx="11.5" fill="#4ade80" stroke="#22201c" stroke-width="1.5"/>
+  <text x="158.0" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="600" font-size="11.5" fill="#062b16" text-anchor="middle">live mvp</text>
+
+  <rect x="374" y="32" width="28" height="28" rx="8" fill="#22201c"/>
+  <rect x="372" y="30" width="28" height="28" rx="8" fill="#ff5a36" stroke="#22201c" stroke-width="2"/>
+  <path d="M380.4 49.6 L391.6 38.4 M382.4 38.4 H391.6 V47.6" stroke="#22201c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="36" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="500" font-size="16.5" fill="#22201c">Local-first AI nutrition coach with</text>
+  <text x="36" y="160" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="500" font-size="16.5" fill="#22201c">256-bit SQLCipher &amp; EXIF sanitization.</text>
+
+  <rect x="36.0" y="186" width="76.6" height="26" rx="6" fill="#cfe6ff" stroke="#22201c" stroke-width="1.5"/><text x="74.3" y="203.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="500" font-size="12" fill="#22201c" text-anchor="middle">Flutter</text><rect x="120.6" y="186" width="92.2" height="26" rx="6" fill="#cceee8" stroke="#22201c" stroke-width="1.5"/><text x="166.7" y="203.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="500" font-size="12" fill="#22201c" text-anchor="middle">SQLCipher</text><rect x="220.8" y="186" width="84.4" height="26" rx="6" fill="#e7defc" stroke="#22201c" stroke-width="1.5"/><text x="263.0" y="203.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="500" font-size="12" fill="#22201c" text-anchor="middle">Supabase</text>
+
+  <text x="36" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="400" font-size="13.5" fill="#66615a">4P + 4C + 9F deterministic math</text>
 </svg>
