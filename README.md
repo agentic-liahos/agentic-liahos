@@ -19,7 +19,7 @@
 <a href="https://agentic-liahos.netlify.app/work/metrocast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-metrocast-dark.svg"><img src="assets/app-metrocast-light.svg" width="49%" alt="MetroCast (HGT-Traffic) — Hybrid Spatio-Temporal Graph Transformer"></picture></a>
 </p>
 
-<p align="center"><sub>Also live: <a href="https://agentic-liahos.netlify.app/work/ops-automation">OpsFlow (Excel, Power Query &amp; BI Automation)</a> · <a href="https://github.com/agentic-liahos/portfolio">Portfolio App</a> · <a href="https://github.com/agentic-liahos/NETSOL-x-NAVTACC">NETSOL x NAVTACC</a> · <a href="https://github.com/agentic-liahos/healthcare-capacity-analysis">Healthcare Capacity Analysis</a> · <a href="https://github.com/agentic-liahos/Power-BI-Dashboard">Job Postings Dashboard</a> · <a href="https://github.com/agentic-liahos/data-science-journey">Data Science Journey</a></sub></p>
+<p align="center"><sub>Top Repo: <a href="https://github.com/agentic-liahos/FinSight-AI"><strong>FinSight AI</strong></a> (<a href="https://ai-finsight.streamlit.app/">Live App</a>) · <a href="https://agentic-liahos.netlify.app/work/ops-automation">OpsFlow (Excel, Power Query &amp; BI Automation)</a> · <a href="https://github.com/agentic-liahos/healthcare-capacity-analysis">Healthcare Capacity Analysis</a> · <a href="https://github.com/agentic-liahos/Power-BI-Dashboard">Job Postings Dashboard</a> · <a href="https://github.com/agentic-liahos/data-science-journey">Data Science Journey</a></sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-repos-dark.svg"><img src="assets/label-repos-light.svg" width="100%" alt="Experience & Public Repositories"></picture>
 
