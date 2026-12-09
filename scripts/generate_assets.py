@@ -427,6 +427,28 @@ def main() -> None:
 
     apps = [
         (
+            "finsight",
+            "FinSight AI",
+            "streamlit · owner",
+            False,
+            "5-stage deterministic invoice & PO",
+            "auditor with grounded LLM summaries.",
+            [("Python", "blue"), ("Streamlit", "amber"), ("Gemini API", "purple")],
+            "Vendor · PO · Price · Receipt · Dupes",
+            '<rect x="20" y="15" width="24" height="34" rx="4" fill="#cfe6ff" stroke="#0a0b18" stroke-width="2"/><line x1="25" y1="24" x2="39" y2="24" stroke="#0a0b18" stroke-width="2" stroke-linecap="round"/><line x1="25" y1="31" x2="39" y2="31" stroke="#0a0b18" stroke-width="2" stroke-linecap="round"/><path d="M25 39 L29 43 L38 35" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>',
+        ),
+        (
+            "chronocongisec",
+            "ChronoCongiSec",
+            "public · contributor",
+            False,
+            "Security &amp; cognitive telemetry",
+            "platform built for real-time defense.",
+            [("Security", "pink"), ("AI", "blue"), ("Contributor", "teal")],
+            "github.com/9m2usman/ChronoCongiSec",
+            '<path d="M32 14 L46 20 V33 C46 42 39 48 32 51 C25 48 18 42 18 33 V20 Z" fill="#ff7a59" stroke="#0a0b18" stroke-width="2"/><circle cx="32" cy="32" r="6" fill="#ffffff" stroke="#0a0b18" stroke-width="2"/>',
+        ),
+        (
             "sahara",
             "Sahara",
             "live mvp",
@@ -438,17 +460,6 @@ def main() -> None:
             '<path d="M32 14 L46 20 V33 C46 42 39 48 32 51 C25 48 18 42 18 33 V20 Z" fill="#4ade80" stroke="#0a0b18" stroke-width="2"/><path d="M26 33 L30 37 L39 27" fill="none" stroke="#0a0b18" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>',
         ),
         (
-            "finsight",
-            "FinSight AI",
-            "live mvp",
-            False,
-            "5-stage deterministic invoice & PO",
-            "auditor with grounded LLM summaries.",
-            [("Python", "blue"), ("Gemini API", "amber"), ("PyTest", "purple")],
-            "Vendor · PO · Price · Receipt · Dupes",
-            '<rect x="20" y="15" width="24" height="34" rx="4" fill="#cfe6ff" stroke="#0a0b18" stroke-width="2"/><line x1="25" y1="24" x2="39" y2="24" stroke="#0a0b18" stroke-width="2" stroke-linecap="round"/><line x1="25" y1="31" x2="39" y2="31" stroke="#0a0b18" stroke-width="2" stroke-linecap="round"/><path d="M25 39 L29 43 L38 35" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round"/>',
-        ),
-        (
             "biteops",
             "BiteOps",
             "live mvp",
@@ -458,17 +469,6 @@ def main() -> None:
             [("Flutter", "blue"), ("SQLCipher", "teal"), ("Supabase", "purple")],
             "4P + 4C + 9F deterministic math",
             '<circle cx="32" cy="32" r="15" fill="#ff7a59" stroke="#0a0b18" stroke-width="2"/><path d="M32 22 V32 L39 36" fill="none" stroke="#0a0b18" stroke-width="2.5" stroke-linecap="round"/>',
-        ),
-        (
-            "metrocast",
-            "MetroCast",
-            "ms thesis",
-            True,
-            "Hybrid spatio-temporal graph",
-            "transformer ranking #1 of 6 models.",
-            [("PyTorch", "amber"), ("GNN", "blue"), ("Attention", "purple")],
-            "METR-LA & PEMS-BAY · Wilcoxon p < 0.05",
-            '<line x1="20" y1="42" x2="32" y2="20" stroke="#0a0b18" stroke-width="2"/><line x1="44" y1="42" x2="32" y2="20" stroke="#0a0b18" stroke-width="2"/><line x1="20" y1="42" x2="44" y2="42" stroke="#0a0b18" stroke-width="2"/><circle cx="32" cy="20" r="5" fill="#fbbf24" stroke="#0a0b18" stroke-width="2"/><circle cx="20" cy="42" r="5" fill="#58a6ff" stroke="#0a0b18" stroke-width="2"/><circle cx="44" cy="42" r="5" fill="#4ade80" stroke="#0a0b18" stroke-width="2"/>',
         ),
     ]
 

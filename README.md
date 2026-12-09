@@ -13,13 +13,13 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-mvps-dark.svg"><img src="assets/label-mvps-light.svg" width="100%" alt="Flagship Live MVPs"></picture>
 
 <p align="center">
+<a href="https://github.com/agentic-liahos/FinSight-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-finsight-dark.svg"><img src="assets/app-finsight-light.svg" width="49%" alt="FinSight AI — Automated Invoice & PO Auditor (Streamlit · Owner)"></picture></a>
+<a href="https://github.com/9m2usman/ChronoCongiSec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-chronocongisec-dark.svg"><img src="assets/app-chronocongisec-light.svg" width="49%" alt="ChronoCongiSec — Security & Cognitive Telemetry (Contributor)"></picture></a>
 <a href="https://agentic-liahos.netlify.app/work/sahara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-sahara-dark.svg"><img src="assets/app-sahara-light.svg" width="49%" alt="Sahara — Policy-Gated Agentic AI Assistant"></picture></a>
-<a href="https://agentic-liahos.netlify.app/work/finsight-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-finsight-dark.svg"><img src="assets/app-finsight-light.svg" width="49%" alt="FinSight AI — Automated Invoice & PO Auditor"></picture></a>
 <a href="https://agentic-liahos.netlify.app/work/biteops"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-biteops-dark.svg"><img src="assets/app-biteops-light.svg" width="49%" alt="BiteOps — Local-First AI Nutrition & Coaching Engine"></picture></a>
-<a href="https://agentic-liahos.netlify.app/work/metrocast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-metrocast-dark.svg"><img src="assets/app-metrocast-light.svg" width="49%" alt="MetroCast (HGT-Traffic) — Hybrid Spatio-Temporal Graph Transformer"></picture></a>
 </p>
 
-<p align="center"><sub>Top Repo: <a href="https://github.com/agentic-liahos/FinSight-AI"><strong>FinSight AI</strong></a> (<a href="https://ai-finsight.streamlit.app/">Live App</a>) · <a href="https://agentic-liahos.netlify.app/work/ops-automation">OpsFlow (Excel, Power Query &amp; BI Automation)</a> · <a href="https://github.com/agentic-liahos/healthcare-capacity-analysis">Healthcare Capacity Analysis</a> · <a href="https://github.com/agentic-liahos/Power-BI-Dashboard">Job Postings Dashboard</a> · <a href="https://github.com/agentic-liahos/data-science-journey">Data Science Journey</a></sub></p>
+<p align="center"><sub>Also live: <a href="https://agentic-liahos.netlify.app/work/metrocast">MetroCast (HGT-Traffic)</a> · <a href="https://agentic-liahos.netlify.app/work/ops-automation">OpsFlow (Excel &amp; BI)</a> · <a href="https://github.com/agentic-liahos/portfolio">Portfolio App</a> · <a href="https://github.com/agentic-liahos/NETSOL-x-NAVTACC">NETSOL x NAVTACC</a></sub></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-repos-dark.svg"><img src="assets/label-repos-light.svg" width="100%" alt="Experience & Public Repositories"></picture>
 
